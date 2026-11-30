@@ -4,7 +4,7 @@ Prioritizes work between teams on a construction site by **safety compatibility 
 
 > It started from a field practice: walking through SIMOPS on the project AutoCAD sketch cut our coordination meeting by 15 minutes. This prototype does that cross-check *before* the meeting, so the meeting only handles the decisions.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** https://simops-yxxn9v8xkopevatcrtvfww.streamlit.app/
 
 ![Zone map](1_zone_map.png)
 
