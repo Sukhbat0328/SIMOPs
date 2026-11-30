@@ -19,7 +19,7 @@ from simops_viz import active_in_slot, gantt, team_colors, zone_map
 ROOT = Path(__file__).parent
 SAMPLE = ROOT / "SIMOPS_Agent_Data_Model_UMW-01.xlsx"
 MAP_PNG = ROOT / "UMW-01_Zone_Map.png"
-AUTHOR = {"name": "Sukhbat Davaatseren", "linkedin": "", "github": ""}   # add your profile links here
+AUTHOR = {"name": "Sukhbat Davaatseren", "linkedin": "https://www.linkedin.com/in/sukhbat-davaatseren-pmp%C2%AE-asq-cssgb-30534938b/", "github": "https://github.com/Sukhbat0328/simops"}   # add your profile links here
 
 st.set_page_config(page_title="SIMOPS coordination agent", page_icon=":material/engineering:", layout="wide")
 st.html("<style>.block-container{padding-top:2.8rem;padding-bottom:2rem}"
