@@ -90,7 +90,7 @@ with st.sidebar:
     st.divider()
     st.caption("Fictional site and data, built as a portfolio prototype. Decision support only: permits and the "
                "site SIMOPS matrix remain the authority.")
-    links = " · ".join(f"[{k.title()}]({v})" for k, v in AUTHOR.items() if k != "name" and v)
+    links = " · ".join(f"[{k()}]({v})" for k, v in AUTHOR.items() if k != "name" and v)
     st.caption(f"Built by {AUTHOR['name']}" + (f" · {links}" if links else ""))
 
 w_now = tuple(st.session_state[k] for k in ("w_crit", "w_down", "w_rec", "w_ms"))
